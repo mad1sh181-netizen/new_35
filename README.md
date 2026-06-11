@@ -1,0 +1,1 @@
+Bunda index fayyl bor
